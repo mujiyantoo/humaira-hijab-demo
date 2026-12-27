@@ -1,13 +1,14 @@
 node_modules/
 .next/
 out/
-.env
-.env.local
 .vercel
 *.log
 .DS_Store
 
 .env
 .env.local
+.env*.local
+
+# orders are generated at runtime; keep only the demo sample
 orders/*.json
 !orders/HJ-20261201-DEMO.json
