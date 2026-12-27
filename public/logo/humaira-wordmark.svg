@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 140" width="896" height="140" role="img" aria-label="Humaira Hijab">
+  <g transform="translate(0,20)">
+    <path d="M0,0 L0,100 M60,0 L60,100 M0,50 L60,50" transform="translate(0,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,0 L0,68 Q0,100 30,100 Q60,100 60,68 L60,0" transform="translate(76,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,100 L0,0 L30,58 L60,0 L60,100" transform="translate(152,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,100 L30,0 L60,100 M10,66 L50,66" transform="translate(228,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M30,0 L30,100" transform="translate(304,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,100 L0,0 L38,0 Q60,0 60,22 Q60,44 38,44 L0,44 M38,44 L60,100" transform="translate(380,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,100 L30,0 L60,100 M10,66 L50,66" transform="translate(456,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,0 L0,100 M60,0 L60,100 M0,50 L60,50" transform="translate(532,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M30,0 L30,100" transform="translate(608,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M60,0 L60,74 Q60,100 30,100 Q0,100 0,76" transform="translate(684,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,100 L30,0 L60,100 M10,66 L50,66" transform="translate(760,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M0,0 L0,100 M0,0 L36,0 Q58,0 58,24 Q58,48 36,48 L0,48 M0,48 L40,48 Q62,48 62,74 Q62,100 40,100 L0,100" transform="translate(836,0)" fill="none" stroke="#7A2336" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter"/>
+  </g>
+</svg>

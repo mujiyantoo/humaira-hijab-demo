@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palet Humaira Hijab */
+  --color-humaira-rose: #C23B57;
+  --color-rona-blush: #E58A9B;
+  --color-petal: #FCE9EC;
+  --color-krem-susu: #FFF8F4;
+  --color-burgundy: #7A2336;
+  --color-kakao: #3A2B2F;
+  --color-mauve: #8B6F76;
+  --color-sage: #5E8C6A;
+  --color-amber-lembut: #D9923B;
+
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-humaira: 14px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-krem-susu);
+  color: var(--color-kakao);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ornamen arabesque halus */
+.ornament {
+  background-image: radial-gradient(circle at 1px 1px, rgba(194, 59, 87, 0.10) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+/* Mikroanimasi wishlist */
+@keyframes blush-pulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.22); }
+  100% { transform: scale(1); }
+}
+.blush-pulse {
+  animation: blush-pulse 420ms ease-out;
+}

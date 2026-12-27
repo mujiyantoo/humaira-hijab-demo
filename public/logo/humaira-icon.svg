@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Humaira Hijab">
+  <g transform="translate(0,0) scale(1.0)">
+  <path d="M60,4 L116,60 L60,116 L4,60 Z" fill="none" stroke="#7A2336" stroke-width="9" stroke-linejoin="miter"/>
+  <path d="M60,4 L60,116 M4,60 L116,60" stroke="#C23B57" stroke-width="2.5" opacity="0.35"/>
+  <path d="M60,4 L4,60 L60,116 Z" fill="#C23B57" opacity="0.10"/>
+  <path d="M42,36 L42,84 M78,36 L78,84 M42,60 L78,60" fill="none" stroke="#7A2336" stroke-width="11" stroke-linecap="square"/>
+  </g>
+</svg>

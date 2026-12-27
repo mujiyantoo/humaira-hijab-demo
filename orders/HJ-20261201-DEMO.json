@@ -1,0 +1,38 @@
+{
+  "order_no": "HJ-20261201-DEMO",
+  "status": "dibayar",
+  "dibuat": "2026-12-01T03:12:44.000Z",
+  "pembeli": {
+    "nama": "Rina (contoh)",
+    "hp": "0812-0000-0000",
+    "email": "rina@contoh.test",
+    "alamat": "Jl. Contoh No. 12, RT 01/RW 02",
+    "provinsi": "Jawa Barat",
+    "kota": "Kota Bandung",
+    "kecamatan": "Coblong",
+    "kodepos": "40131",
+    "catatan": "Bungkus kado bila bisa"
+  },
+  "item": [
+    {
+      "id": "ev-milyarda-hijab-bergo-amira-jilbab-instan-hijab",
+      "nama": "Milyarda Hijab - Bergo Amira Jilbab Instan Hijab",
+      "warna": "Hitam",
+      "ukuran": "All Size",
+      "qty": 2,
+      "harga": 49000,
+      "jumlah": 98000,
+      "asal": "Bandung",
+      "gambar": "/produk/milyarda-hijab-bergo-amira-jilbab-instan-hijab.jpg"
+    }
+  ],
+  "subtotal": 98000,
+  "ongkir": 0,
+  "total": 98000,
+  "paket": ["Bandung"],
+  "catatan": "",
+  "resi": "",
+  "ongkir_paket": [],
+  "stok_dicek": true,
+  "updated_at": "2026-12-01T04:00:00.000Z"
+}
